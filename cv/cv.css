@@ -181,19 +181,19 @@
 
   .cv-contact {
     margin-block-start: 5pt;
-    font-size: 9pt;
+    font-size: 8.3pt;
     font-weight: 500;
     color: var(--cv-ink);
     display: flex;
     flex-wrap: wrap;
-    gap: 4pt 8pt;
+    gap: 3pt 5.5pt;
     list-style: none;
   }
 
   .cv-contact li {
     display: inline-flex;
     align-items: center;
-    gap: 8pt;
+    gap: 5.5pt;
   }
 
   .cv-contact li:not(:last-child)::after {

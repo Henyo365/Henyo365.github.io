@@ -20,6 +20,7 @@ Tengo disponibilidad inmediata para trabajar en modalidad **100% remota** y pued
 
 **Portafolio:** https://henyo365.github.io/
 **Demos en producción:** https://www.totalstorehs.shop/ | https://editor3d-production.up.railway.app/
+**LinkedIn:** https://www.linkedin.com/in/hendry-yovera/
 **GitHub:** https://github.com/Henyo365
 **Correo:** yhendry536@gmail.com
 **Teléfono / WhatsApp:** +58 412-7483632
@@ -41,7 +42,7 @@ He integrado pasarelas de pago con **Stripe** (Remesas Venezuela), desarrollado 
 
 Tengo disponibilidad inmediata para modalidad **remota** y me encantaría conversar sobre cómo puedo aportar al equipo.
 
-Portafolio: https://henyo365.github.io/ | GitHub: https://github.com/Henyo365 | Email: yhendry536@gmail.com | Tel: +58 412-7483632
+Portafolio: https://henyo365.github.io/ | LinkedIn: https://www.linkedin.com/in/hendry-yovera/ | GitHub: https://github.com/Henyo365 | Email: yhendry536@gmail.com | Tel: +58 412-7483632
 
 Un saludo,
 **Hendry José Yovera Rojas**

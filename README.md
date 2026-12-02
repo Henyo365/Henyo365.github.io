@@ -10,6 +10,7 @@ Sitio web de portafolio profesional bilingüe (**Español / Inglés**) y curríc
 - `cv/CV-Hendry-Yovera-ES.pdf` y `cv/CV-Hendry-Yovera-EN.pdf` — PDFs compilados de 2 páginas listos para enviar por LinkedIn, correo o portales de empleo.
 - `cv/CV-Hendry-Yovera-ES.md` y `cv/CV-Hendry-Yovera-EN.md` — Versiones en texto plano / Markdown listas para copiar en formularios ATS y perfil de LinkedIn.
 - `cv/carta-presentacion-infojobs.md` — Plantillas de carta de presentación (completa y corta) para InfoJobs y LinkedIn.
+- `cv/linkedin-banner.png` — Banner de portada para LinkedIn (`1584×396 px`) con la estética del portafolio.
 
 ## Vista previa local
 

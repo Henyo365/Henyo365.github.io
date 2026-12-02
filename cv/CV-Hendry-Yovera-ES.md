@@ -1,7 +1,7 @@
 # HENDRY JOSÉ YOVERA ROJAS
 **Ingeniero de Sistemas · Desarrollador Full-Stack, Mobile, Desktop & Sistemas**
 
-+58 412-7483632 | yhendry536@gmail.com | https://henyo365.github.io/ | https://github.com/Henyo365 | Coro, Venezuela (Disponible Remoto)
++58 412-7483632 | yhendry536@gmail.com | https://henyo365.github.io/ | https://www.linkedin.com/in/hendry-yovera/ | https://github.com/Henyo365 | Coro, Venezuela (Disponible Remoto)
 
 ---
 
