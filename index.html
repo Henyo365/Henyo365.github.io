@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Hendry Yovera — Ingeniero de Sistemas y Desarrollador Full-Stack</title>
+  <meta name="description" content="Portafolio de ingeniería de Hendry José Yovera Rojas: desarrollo Full-Stack Web, Mobile (React Native/Expo), Desktop POS/ERP (Electron/SQLite), 3D, IA y sistemas nativos en Rust.">
+  <meta name="theme-color" content="#F8F7F4">
+  <meta property="og:title" content="Hendry Yovera — Ingeniero de Sistemas y Desarrollador Full-Stack">
+  <meta property="og:description" content="Aplicaciones web y móviles en producción, POS/ERP con hardware fiscal, plataformas 3D, CRM con IA y motores de baja latencia en Rust.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://henyo365.github.io/">
+  <meta property="og:image" content="https://henyo365.github.io/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hendry Yovera — Ingeniero de Sistemas y Desarrollador Full-Stack">
+  <meta name="twitter:description" content="Aplicaciones web y móviles en producción, POS/ERP con hardware fiscal, plataformas 3D, CRM con IA y motores de baja latencia en Rust.">
+  <meta name="twitter:image" content="https://henyo365.github.io/assets/og-cover.png">
+  <link rel="canonical" href="https://henyo365.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="skip-link visually-hidden" href="#main-heading" data-i18n="skip">Saltar al contenido principal</a>
+
+      <a class="brand" href="#inicio" aria-label="Hendry Yovera — Inicio">
+        <span class="brand__mark" aria-hidden="true">HY</span>
+        <span class="brand__name">Hendry Yovera</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Principal" data-i18n-aria="navLabel">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#proyectos" data-i18n="navProjects">Proyectos</a></li>
+          <li><a class="site-nav__link" href="#experiencia" data-i18n="navExperience">Experiencia</a></li>
+          <li><a class="site-nav__link" href="#stack" data-i18n="navStack">Stack</a></li>
+          <li><a class="site-nav__link" href="#contacto" data-i18n="navContact">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-switch__btn" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="btn btn--primary btn--nav" id="open-cv-nav" data-i18n="navCvBtn">Descargar CV</button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menú de navegación"
+          data-i18n-aria="menuOpen"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path class="nav-toggle__bar" d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="wrap mobile-menu__inner">
+        <nav aria-label="Menú móvil" data-i18n-aria="mobileNavLabel">
+          <ul class="mobile-menu__list">
+            <li><a class="mobile-menu__link" href="#proyectos" data-i18n="navProjects">Proyectos</a></li>
+            <li><a class="mobile-menu__link" href="#experiencia" data-i18n="navExperience">Experiencia</a></li>
+            <li><a class="mobile-menu__link" href="#stack" data-i18n="navStack">Stack</a></li>
+            <li><a class="mobile-menu__link" href="#contacto" data-i18n="navContact">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu__footer">
+          <a class="btn btn--primary btn--full" href="cv/CV-Hendry-Yovera-ES.pdf" download data-cv-download="es" data-i18n="dlCvEs">Descargar CV (Español PDF)</a>
+          <a class="btn btn--secondary btn--full" href="cv/CV-Hendry-Yovera-EN.pdf" download data-cv-download="en" data-i18n="dlCvEn">Descargar CV (Inglés PDF)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="status-line">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Ingeniero de Sistemas · Disponible para trabajo remoto</span>
+          </p>
+
+          <h1 id="main-heading" class="hero__title" tabindex="-1" data-i18n="heroTitle">
+            Hendry Yovera. Software Full-Stack, Mobile y Sistemas en producción.
+          </h1>
+
+          <p class="hero__lead" data-i18n="heroLead">
+            Diseño, construyo y despliego aplicaciones completas de extremo a extremo: plataformas web y móviles, sistemas POS/ERP con hardware fiscal, configuradores 3D, CRM con IA y motores nativos en Rust.
+          </p>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn--primary" id="open-cv-hero" data-i18n="heroCtaPrimary">Descargar CV (ES / EN)</button>
+            <a class="btn btn--secondary" href="#proyectos" data-i18n="heroCtaSecondary">Ver proyectos</a>
+          </div>
+
+          <ul class="hero__links" role="list">
+            <li><a href="https://github.com/Henyo365" target="_blank" rel="noopener noreferrer">GitHub (@Henyo365)</a></li>
+            <li><a href="mailto:yhendry536@gmail.com">yhendry536@gmail.com</a></li>
+            <li><a href="tel:+584127483632">+58 412-7483632</a></li>
+          </ul>
+        </div>
+
+        <aside class="hero__spec" aria-label="Resumen técnico" data-i18n-aria="heroSpecAria">
+          <div class="spec-card">
+            <div class="spec-card__profile">
+              <picture class="spec-avatar">
+                <source srcset="assets/hendry-portrait.webp" type="image/webp">
+                <img
+                  src="assets/hendry-portrait.jpg"
+                  alt="Retrato profesional de Hendry José Yovera Rojas"
+                  width="360"
+                  height="360"
+                  fetchpriority="high"
+                >
+              </picture>
+              <div class="spec-card__id">
+                <span class="mono-label">PROFILE // FULL-STACK</span>
+                <p class="spec-card__name">Hendry José Yovera Rojas</p>
+                <span class="spec-pill" data-i18n="specLocation">Coro, Venezuela · Remoto</span>
+              </div>
+            </div>
+
+            <dl class="spec-facts">
+              <div class="spec-facts__row">
+                <dt data-i18n="specDegreeLabel">Formación</dt>
+                <dd data-i18n="specDegreeVal">Ingeniería de Sistemas (UNEFA, 2025)</dd>
+              </div>
+              <div class="spec-facts__row">
+                <dt data-i18n="specFocusLabel">Especialidades</dt>
+                <dd data-i18n="specFocusVal">Web Full-Stack · Mobile Expo · Desktop Electron · 3D · IA · Rust</dd>
+              </div>
+              <div class="spec-facts__row">
+                <dt data-i18n="specShippedLabel">Software entregado</dt>
+                <dd data-i18n="specShippedVal">12+ aplicaciones comerciales, SaaS, móviles y nativas</dd>
+              </div>
+              <div class="spec-facts__row">
+                <dt data-i18n="specCoreLabel">Stack principal</dt>
+                <dd class="mono-text">TypeScript · React 19 · Next.js · Node.js · Expo · Electron · Rust · Python · SQLite · Firebase</dd>
+              </div>
+            </dl>
+
+            <div class="spec-card__cvbar">
+              <a class="spec-cv-link" href="cv/cv-es.html" data-i18n="viewCvEs">Ver CV Español ↗</a>
+              <a class="spec-cv-link" href="cv/cv-en.html" data-i18n="viewCvEn">Ver CV Inglés ↗</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="proyectos" class="section section--alt">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <h2 class="section__title" data-i18n="projectsHeading">Proyectos seleccionados</h2>
+            <p class="section__sub" data-i18n="projectsSub">
+              Aplicaciones construidas con arquitectura real, seguridad y despliegue. Haz clic en cualquier proyecto para inspeccionar su arquitectura técnica.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar proyectos por área" data-i18n-aria="filterAria">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true" data-i18n="filterAll">Todos (7)</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false" data-i18n="filterFullstack">Full-Stack &amp; IA</button>
+            <button type="button" class="filter-btn" data-filter="desktop" aria-pressed="false" data-i18n="filterDesktop">Desktop &amp; ERP</button>
+            <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false" data-i18n="filterMobile">Mobile &amp; PWA</button>
+            <button type="button" class="filter-btn" data-filter="web3d" aria-pressed="false" data-i18n="filterWeb3d">3D &amp; SaaS</button>
+            <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">Sistemas &amp; Rust</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. Stamply 3D (Featured Full-Width Card) -->
+          <article class="project-card project-card--featured" data-category="web3d" data-project-id="stamply">
+            <div class="project-card__visual project-card__visual--photo">
+              <picture>
+                <source srcset="assets/stamply-3d.webp" type="image/webp">
+                <img
+                  src="assets/stamply-3d.jpg"
+                  alt="Interfaz de Stamply Studio mostrando patronaje 2D escala 1:1 CAD y vista previa 3D de franela en tiempo real con controles de diseño y exportación 360°"
+                  width="1024"
+                  height="575"
+                  fetchpriority="high"
+                >
+              </picture>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catWeb3d">SaaS · 3D &amp; E-Commerce</span>
+                <span class="mono-meta">Next.js · Three.js</span>
+              </div>
+              <h3 class="project-card__title">Stamply — Custom 3D App</h3>
+              <p class="project-card__desc" data-i18n="p_stamply_short">
+                Configurador 3D en tiempo real para personalización de prendas (DTF, serigrafía, foil), vista plana 2D, exportación MP4 con WebCodecs y panel admin.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>Next.js</li>
+                <li>React Three Fiber</li>
+                <li>Express</li>
+                <li>Prisma</li>
+                <li>WebCodecs</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="stamply" data-i18n="viewArchitecture">Ver arquitectura →</button>
+                <div class="project-card__links">
+                  <a class="link-ext link-ext--live" href="https://editor3d-production.up.railway.app/" target="_blank" rel="noopener noreferrer" data-i18n="liveDemo">Demo en vivo ↗</a>
+                  <a class="link-ext" href="https://github.com/Henyo365/Editor_3D" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. TotalStore HS -->
+          <article class="project-card" data-category="fullstack" data-project-id="totalstore">
+            <div class="project-card__visual project-card__visual--photo project-card__visual--light">
+              <picture>
+                <source srcset="assets/totalstore-web.webp" type="image/webp">
+                <img
+                  src="assets/totalstore-web.jpg"
+                  alt="Tienda online TotalStore HS mostrando catálogo interactivo con filtros, tasa BCV en vivo, precios en USD y bolívares y pedidos por WhatsApp"
+                  width="1024"
+                  height="707"
+                  loading="lazy"
+                >
+              </picture>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catStore">E-Commerce · Web + Mobile</span>
+                <span class="mono-meta">totalstorehs.shop</span>
+              </div>
+              <h3 class="project-card__title">TotalStore HS</h3>
+              <p class="project-card__desc" data-i18n="p_totalstore_short">
+                E-commerce comercial con pedidos por WhatsApp, conversión automática a tasa BCV, compresión WebP en cliente, módulo de sorteos y app móvil de tickets.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>React 19</li>
+                <li>Vite 8</li>
+                <li>Firebase 12</li>
+                <li>Framer Motion</li>
+                <li>React Native</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="totalstore" data-i18n="viewArchitecture">Ver arquitectura →</button>
+                <div class="project-card__links">
+                  <a class="link-ext link-ext--live" href="https://www.totalstorehs.shop/" target="_blank" rel="noopener noreferrer" data-i18n="liveSite">Sitio en vivo ↗</a>
+                  <a class="link-ext" href="https://github.com/Henyo365/TotalStoreHS" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. HYStore Business Suite -->
+          <article class="project-card" data-category="desktop" data-project-id="hystore">
+            <div class="project-card__visual project-card__visual--dark">
+              <div class="ui-mock ui-mock--pos" role="img" aria-label="Interfaz de arquitectura HYStore Business Suite POS y ERP" data-i18n-aria="ariaHystore">
+                <div class="ui-mock__bar">
+                  <div class="ui-mock__brand">
+                    <img class="ui-mock__wordmark" src="assets/hystore-logo.png" alt="" width="76" height="20" loading="lazy">
+                    <span>Suite v3.0</span>
+                  </div>
+                  <span class="ui-badge ui-badge--ok">SQLite WAL · LAN SSE</span>
+                </div>
+                <div class="ui-mock__grid">
+                  <div class="ui-panel">
+                    <span class="ui-k">SENIAT · FISCAL</span>
+                    <span class="ui-v" data-i18n="mTaxVal">IVA 0/8/16% + IGTF 3%</span>
+                    <span class="ui-s">COM TFHKA / Bixolon · BCV Sync</span>
+                  </div>
+                  <div class="ui-panel">
+                    <span class="ui-k" data-i18n="mSecurity">SEGURIDAD</span>
+                    <span class="ui-v">Ed25519 + scrypt</span>
+                    <span class="ui-s">contextIsolation · VACUUM INTO</span>
+                  </div>
+                </div>
+                <div class="ui-mock__strip">
+                  <span>F1 Scanner</span>
+                  <span data-i18n="mPay">F5 Cobrar</span>
+                  <span>F7 Fiscal</span>
+                  <span data-i18n="mLedgers">.xlsx Libros</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catDesktop">Desktop · POS / ERP</span>
+                <span class="mono-meta">Electron · SQLite</span>
+              </div>
+              <h3 class="project-card__title">HYStore Business Suite v3.0</h3>
+              <p class="project-card__desc" data-i18n="p_hystore_short">
+                ERP y punto de venta multisede con cumplimiento fiscal SENIAT, impresoras fiscales COM, red LAN en tiempo real y licenciamiento criptográfico Ed25519.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>Electron</li>
+                <li>React 19</li>
+                <li>TypeScript</li>
+                <li>SQLite WAL</li>
+                <li>ExcelJS</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="hystore" data-i18n="viewArchitecture">Ver arquitectura →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Mando CRM -->
+          <article class="project-card" data-category="fullstack" data-project-id="mando">
+            <div class="project-card__visual project-card__visual--dark">
+              <div class="ui-mock ui-mock--crm" role="img" aria-label="Arquitectura de Mando CRM con IA Gemini, Railway y webhooks de Meta" data-i18n-aria="ariaMando">
+                <div class="ui-mock__bar">
+                  <span class="ui-mock__title">Mando CRM · Command Center</span>
+                  <span class="ui-badge ui-badge--blue">PWA · Railway + Firebase</span>
+                </div>
+                <div class="pipeline-diagram">
+                  <div class="pipe-node">
+                    <span class="ui-k" data-i18n="mChannels">CANALES</span>
+                    <strong>Meta Webhooks</strong>
+                    <span>IG · FB · WhatsApp</span>
+                  </div>
+                  <span class="pipe-arrow" aria-hidden="true">→</span>
+                  <div class="pipe-node pipe-node--accent">
+                    <span class="ui-k" data-i18n="mAiEngine">MOTOR IA</span>
+                    <strong>Node 22 + Gemini</strong>
+                    <span>Cron 2m · RBAC</span>
+                  </div>
+                  <span class="pipe-arrow" aria-hidden="true">→</span>
+                  <div class="pipe-node">
+                    <span class="ui-k" data-i18n="mMultiStore">MULTINEGOCIO</span>
+                    <strong>3 Firestore</strong>
+                    <span>TotalStore · Stamply</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catFullstack">Full-Stack · IA &amp; CRM</span>
+                <span class="mono-meta">Node.js 22 · Firebase</span>
+              </div>
+              <h3 class="project-card__title">Mando CRM</h3>
+              <p class="project-card__desc" data-i18n="p_mando_short">
+                Centro de mando multinegocio con PWA, servidor Node 22 en Railway, Google Gemini API, webhooks de Meta y aislamiento de permisos RBAC.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>React + TS</li>
+                <li>Node.js 22</li>
+                <li>Gemini API</li>
+                <li>Firebase RBAC</li>
+                <li>Railway</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="mando" data-i18n="viewArchitecture">Ver arquitectura →</button>
+                <a class="link-ext" href="https://github.com/Henyo365/CRM" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. MiRestaurante v2.0 -->
+          <article class="project-card" data-category="mobile" data-project-id="mirestaurante">
+            <div class="project-card__visual project-card__visual--dark">
+              <div class="ui-mock ui-mock--kds" role="img" aria-label="Vista del flujo KDS y menú QR de MiRestaurante v2.0" data-i18n-aria="ariaKds">
+                <div class="ui-mock__bar">
+                  <div class="ui-mock__brand">
+                    <img src="assets/mirestaurante-icon.png" alt="" width="22" height="22" loading="lazy">
+                    <span>MiRestaurante v2.0</span>
+                  </div>
+                  <span class="ui-badge ui-badge--ok">Expo Mobile + PWA</span>
+                </div>
+                <div class="kds-lanes">
+                  <div class="kds-lane">
+                    <span class="ui-k" data-i18n="mQrTable">QR MESA</span>
+                    <strong>/?r=mesa-04</strong>
+                    <span data-i18n="mMenu3d">Menú 3D/AR</span>
+                  </div>
+                  <div class="kds-lane">
+                    <span class="ui-k" data-i18n="mKitchen">COCINA KDS</span>
+                    <strong data-i18n="mPreparing">En preparación</strong>
+                    <span data-i18n="mLiveTimer">Semáforo vivo</span>
+                  </div>
+                  <div class="kds-lane">
+                    <span class="ui-k" data-i18n="mPosReg">CAJA POS</span>
+                    <strong data-i18n="mCurrency">USD / Bs</strong>
+                    <span>RBAC Multi-Tenant</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catMobile">Mobile · PWA &amp; POS</span>
+                <span class="mono-meta">Expo · TypeScript</span>
+              </div>
+              <h3 class="project-card__title">MiRestaurante v2.0</h3>
+              <p class="project-card__desc" data-i18n="p_mirestaurante_short">
+                Suite multi-restaurante con POS multi-moneda, pantalla de cocina KDS en tiempo real y menú digital QR instalable como PWA con visor 3D/AR.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>Expo (RN + Web)</li>
+                <li>TypeScript</li>
+                <li>Zustand</li>
+                <li>Firebase RBAC</li>
+                <li>Jest</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="mirestaurante" data-i18n="viewArchitecture">Ver arquitectura →</button>
+                <a class="link-ext" href="https://github.com/Henyo365/Mi_Restaurant" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Traductor RT -->
+          <article class="project-card" data-category="systems" data-project-id="traductor">
+            <div class="project-card__visual project-card__visual--dark">
+              <div class="ui-mock ui-mock--rust" role="img" aria-label="Diagrama de pipeline concurrente de doble canal en Rust para Traductor RT" data-i18n-aria="ariaTraductor">
+                <div class="ui-mock__bar">
+                  <span class="ui-mock__title">Traductor RT · 7 Rust Crates</span>
+                  <span class="ui-badge ui-badge--blue">100% Offline · INT8</span>
+                </div>
+                <div class="rust-lanes">
+                  <div class="rust-row">
+                    <span class="rust-tag">ES → EN</span>
+                    <span>Mic → rubato 16k → Silero VAD → Parakeet INT8 → Opus-MT → WinRT</span>
+                  </div>
+                  <div class="rust-row">
+                    <span class="rust-tag">EN → ES</span>
+                    <span data-i18n="mRustRow2">WASAPI Loopback (sin eco) → ringbuf → Parakeet → Opus-MT → Audio</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catSystems">Sistemas · Rust &amp; IA Local</span>
+                <span class="mono-meta">ONNX · WASAPI</span>
+              </div>
+              <h3 class="project-card__title">Traductor RT (ES ↔ EN)</h3>
+              <p class="project-card__desc" data-i18n="p_traductor_short">
+                Traductor simultáneo bidireccional de voz 100% offline en Rust con captura WASAPI sin eco, ring buffers lock-free y modelos neuronales INT8 locales.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>Rust</li>
+                <li>ONNX Runtime</li>
+                <li>Parakeet TDT</li>
+                <li>Opus-MT</li>
+                <li>WASAPI · egui</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="traductor" data-i18n="viewArchitecture">Ver arquitectura →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. StreamPlay -->
+          <article class="project-card" data-category="systems" data-project-id="streamplay">
+            <div class="project-card__visual project-card__visual--dark">
+              <div class="ui-mock ui-mock--stream" role="img" aria-label="Arquitectura de streaming de baja latencia de StreamPlay con Rust DLL y WebRTC" data-i18n-aria="ariaStream">
+                <div class="ui-mock__bar">
+                  <div class="ui-mock__brand">
+                    <img src="assets/streamplay-logo.png" alt="" width="22" height="22" loading="lazy">
+                    <span>StreamPlay</span>
+                  </div>
+                  <span class="ui-badge ui-badge--blue">WebRTC · Rust DXGI DLL</span>
+                </div>
+                <div class="pipeline-diagram">
+                  <div class="pipe-node">
+                    <span class="ui-k">HOST WIN32</span>
+                    <strong>Rust DXGI DLL</strong>
+                    <span>Direct3D 11 · Audio</span>
+                  </div>
+                  <span class="pipe-arrow" aria-hidden="true">→</span>
+                  <div class="pipe-node pipe-node--accent">
+                    <span class="ui-k" data-i18n="mTransport">TRANSPORTE</span>
+                    <strong>WebRTC + TURN</strong>
+                    <span>aiortc · Docker</span>
+                  </div>
+                  <span class="pipe-arrow" aria-hidden="true">→</span>
+                  <div class="pipe-node">
+                    <span class="ui-k" data-i18n="mClients">CLIENTES</span>
+                    <strong>PC &amp; Android</strong>
+                    <span>ViGEmBus Pad</span>
+                  </div>
+                </div>
+                <div class="ui-mock__strip">
+                  <span>DXGI Capture</span>
+                  <span data-i18n="mStreamPad">Gamepad Virtual</span>
+                  <span data-i18n="mStreamTurn">TURN Propio</span>
+                  <span>Android</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag-domain" data-i18n="catStream">Sistemas · Streaming WebRTC</span>
+                <span class="mono-meta">Rust · Python · Android</span>
+              </div>
+              <h3 class="project-card__title">StreamPlay</h3>
+              <p class="project-card__desc" data-i18n="p_streamplay_short">
+                Motor de streaming de videojuegos y escritorio remoto de baja latencia con librería nativa en Rust (DXGI/Direct3D 11), transporte WebRTC, mandos virtuales ViGEmBus, cliente Android y servidor TURN propio.
+              </p>
+              <ul class="tech-list" role="list">
+                <li>Rust CDylib</li>
+                <li>Direct3D 11 / DXGI</li>
+                <li>WebRTC (aiortc)</li>
+                <li>Android</li>
+                <li>Docker TURN</li>
+              </ul>
+              <div class="project-card__foot">
+                <button type="button" class="link-btn" data-open-project="streamplay" data-i18n="viewArchitecture">Ver arquitectura →</button>
+                <a class="link-ext" href="https://github.com/Henyo365/ParsecClone" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Shipped Apps -->
+        <div class="more-projects">
+          <h3 class="more-projects__title" data-i18n="moreProjectsHeading">Otras aplicaciones desarrolladas</h3>
+          <ul class="ledger" role="list">
+            <li class="ledger__row">
+              <span class="ledger__name">MotoGoLocal / CoroMovilExpress</span>
+              <span class="ledger__desc" data-i18n="mp_motogo">App móvil de entregas y movilidad urbana con geolocalización en vivo, mapas interactivos y Firebase.</span>
+              <span class="ledger__stack">React Native · Expo · Maps · Firebase</span>
+            </li>
+            <li class="ledger__row">
+              <span class="ledger__name">Agenda Docente</span>
+              <span class="ledger__desc" data-i18n="mp_agenda">Aplicación móvil de productividad con dictado por voz nativo, programación de fechas y notificaciones locales.</span>
+              <span class="ledger__stack">React Native · Expo · Voice · Notifications</span>
+            </li>
+            <li class="ledger__row">
+              <span class="ledger__name">BusJamGame</span>
+              <span class="ledger__desc" data-i18n="mp_busjam">Juego móvil 2D construido con renderizado acelerado por GPU en Shopify Skia y animaciones nativas.</span>
+              <span class="ledger__stack">Expo · TypeScript · RN Skia · Reanimated</span>
+            </li>
+            <li class="ledger__row">
+              <span class="ledger__name">RoyalBet Simulator</span>
+              <span class="ledger__desc" data-i18n="mp_royalbet">Aplicación full-stack con feeds deportivos en tiempo real (11 ligas), autenticación bcrypt, panel admin y SQLite.</span>
+              <span class="ledger__stack">Next.js · TypeScript · SQLite · Tailwind</span>
+            </li>
+            <li class="ledger__row">
+              <span class="ledger__name">WebRiffa &amp; Invitación-15</span>
+              <span class="ledger__desc" data-i18n="mp_webriffa">Aplicaciones web interactivas para gestión de sorteos y eventos digitales con animaciones fluidas.</span>
+              <span class="ledger__stack">React · Vite · Firebase · Framer Motion</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="experiencia" class="section">
+      <div class="wrap">
+        <div class="section__head section__head--narrow">
+          <h2 class="section__title" data-i18n="expHeading">Experiencia laboral y formación</h2>
+          <p class="section__sub" data-i18n="expSub">
+            Trayectoria combinando desarrollo profesional para empresas, pasarelas de pago y arquitectura completa de productos comerciales propios.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <div class="timeline__date" data-i18n="exp1Date">Mayo 2025 – Presente</div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="exp1Role">Desarrollador Full-Stack &amp; Sistemas</h3>
+              <p class="timeline__org" data-i18n="exp1Org">Independiente y Proyectos Comerciales · Coro, Venezuela (Remoto)</p>
+              <ul class="timeline__bullets">
+                <li data-i18n="exp1B1">Arquitectura, desarrollo y despliegue de plataformas comerciales en producción (TotalStore HS, Mando CRM, HYStore POS/ERP, Stamply 3D y MiRestaurante).</li>
+                <li data-i18n="exp1B2">Diseño de backends multi-tenant con Firebase Firestore RBAC, Node.js en Railway, Google Gemini API, webhooks de Meta y sincronización LAN/offline con SQLite.</li>
+                <li data-i18n="exp1B3">Desarrollo de sistemas nativos de baja latencia en Rust y Python para traducción de voz offline (ONNX/WASAPI) y streaming remoto por WebRTC + DXGI.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__date" data-i18n="exp2Date">Marzo 2025 – Mayo 2025</div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="exp2Role">Desarrollador de Software / Programador</h3>
+              <p class="timeline__org">Remesas Venezuela</p>
+              <ul class="timeline__bullets">
+                <li data-i18n="exp2B1">Desarrollo e implementación del módulo de recargas a líneas telefónicas venezolanas dentro de la plataforma principal.</li>
+                <li data-i18n="exp2B2">Integración de la API de Stripe para procesamiento seguro y automatizado de pagos y validaciones transaccionales.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__date" data-i18n="exp3Date">Enero 2025 – Febrero 2025</div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="exp3Role">Desarrollador de Software / Programador</h3>
+              <p class="timeline__org">Revive Wellness Group</p>
+              <ul class="timeline__bullets">
+                <li data-i18n="exp3B1">Diseño y desarrollo integral de la plataforma web de Revive Wellness Group, abarcando tanto la interfaz frontend como los servicios de backend.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--edu">
+            <div class="timeline__date">2025</div>
+            <div class="timeline__content">
+              <h3 class="timeline__role" data-i18n="eduTitle">Ingeniería de Sistemas</h3>
+              <p class="timeline__org" data-i18n="eduOrg">Universidad Nacional Experimental de las Fuerzas Armadas (UNEFA)</p>
+              <p class="timeline__note" data-i18n="eduLang">Idiomas: Español (Nativo) · Inglés (Técnico / Documentación y comunicación profesional escrita).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL TECHNICAL STACK MATRIX -->
+    <section id="stack" class="section section--alt">
+      <div class="wrap">
+        <div class="section__head section__head--narrow">
+          <h2 class="section__title" data-i18n="stackHeading">Capacidades y stack técnico completo</h2>
+          <p class="section__sub" data-i18n="stackSub">
+            Herramientas, lenguajes y plataformas utilizadas en aplicaciones reales: desde frontend interactivo y apps móviles hasta bases de datos, hardware fiscal y código nativo.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <h3 class="stack-card__title" data-i18n="st1Title">Web, Frontend &amp; 3D</h3>
+            <p class="stack-card__desc" data-i18n="st1Desc">Interfaces rápidas, accesibles, PWAs instalables y configuradores WebGL/3D en el navegador.</p>
+            <ul class="tech-list" role="list">
+              <li>TypeScript</li>
+              <li>JavaScript ES2024</li>
+              <li>React 19</li>
+              <li>Next.js App Router</li>
+              <li>Vite</li>
+              <li>Tailwind CSS v4</li>
+              <li>Three.js / R3F</li>
+              <li>Framer Motion</li>
+              <li>TanStack Query/Table</li>
+              <li>Zustand</li>
+              <li>WebCodecs</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3 class="stack-card__title" data-i18n="st2Title">Backend, APIs &amp; Datos</h3>
+            <p class="stack-card__desc" data-i18n="st2Desc">Servicios robustos, pasarelas de pago, bases relacionales ACID y arquitecturas multi-tenant.</p>
+            <ul class="tech-list" role="list">
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>SQLite (WAL/ACID)</li>
+              <li>Prisma ORM</li>
+              <li>Firebase Firestore</li>
+              <li>RBAC Security Rules</li>
+              <li>Stripe API</li>
+              <li>Meta Webhooks</li>
+              <li>Zod</li>
+              <li>REST / SSE</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3 class="stack-card__title" data-i18n="st3Title">Mobile Multiplataforma</h3>
+            <p class="stack-card__desc" data-i18n="st3Desc">Apps para Android, iOS y Web con mapas GPS, voz, impresión térmica, códigos QR y gráficos 2D.</p>
+            <ul class="tech-list" role="list">
+              <li>React Native</li>
+              <li>Expo</li>
+              <li>React Navigation</li>
+              <li>RN Skia</li>
+              <li>Reanimated</li>
+              <li>RN Maps &amp; GPS</li>
+              <li>Voice / STT</li>
+              <li>Expo Print &amp; QR</li>
+              <li>PWA Offline</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3 class="stack-card__title" data-i18n="st4Title">Desktop, Hardware &amp; Seguridad</h3>
+            <p class="stack-card__desc" data-i18n="st4Desc">Software comercial endurecido, integración de impresoras fiscales COM y criptografía offline.</p>
+            <ul class="tech-list" role="list">
+              <li>Electron (sandbox)</li>
+              <li>IPC contextBridge</li>
+              <li>Ed25519 Licensing</li>
+              <li>scrypt Auth</li>
+              <li>COM TFHKA/Bixolon</li>
+              <li data-i18n="stSeniat">Cumplimiento SENIAT</li>
+              <li>ExcelJS (.xlsx)</li>
+              <li>LAN Multi-Terminal</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3 class="stack-card__title" data-i18n="st5Title">Sistemas, Audio &amp; Tiempo Real</h3>
+            <p class="stack-card__desc" data-i18n="st5Desc">Pipelines concurrentes en Rust y Python para inferencia neuronal local y streaming WebRTC.</p>
+            <ul class="tech-list" role="list">
+              <li>Rust</li>
+              <li>Python</li>
+              <li>ONNX Runtime (ort)</li>
+              <li>WASAPI Loopback</li>
+              <li>Direct3D 11 / DXGI</li>
+              <li>WebRTC (aiortc)</li>
+              <li>PyAV &amp; OpenCV</li>
+              <li>egui</li>
+              <li>ViGEmBus</li>
+            </ul>
+          </article>
+
+          <article class="stack-card">
+            <h3 class="stack-card__title" data-i18n="st6Title">IA, Cloud &amp; Calidad</h3>
+            <p class="stack-card__desc" data-i18n="st6Desc">Integración de modelos generativos, despliegue continuo, contenedores y pruebas automatizadas.</p>
+            <ul class="tech-list" role="list">
+              <li>Google Gemini API</li>
+              <li>Firebase Hosting/Auth</li>
+              <li>Railway</li>
+              <li>Vercel</li>
+              <li>Docker (coturn)</li>
+              <li>Git / GitHub / GitLab</li>
+              <li>pnpm / npm / Yarn</li>
+              <li>Vitest &amp; Jest</li>
+              <li>ESLint / Oxlint</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV & CONTACT -->
+    <section id="contacto" class="section">
+      <div class="wrap contact-grid">
+        <div class="contact-card">
+          <h2 class="section__title" data-i18n="contactHeading">Contacto directo</h2>
+          <p class="section__sub" data-i18n="contactSub">
+            Disponible para posiciones Full-Stack, Frontend, Backend, Mobile, Desktop o Ingeniería de Sistemas en modalidad remota o por proyecto.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-list__row">
+              <dt data-i18n="cEmailLabel">Correo electrónico</dt>
+              <dd class="contact-list__val">
+                <a href="mailto:yhendry536@gmail.com">yhendry536@gmail.com</a>
+                <button type="button" class="mini-btn" id="copy-email-btn" data-i18n="copyEmail">Copiar</button>
+              </dd>
+            </div>
+            <div class="contact-list__row">
+              <dt data-i18n="cPhoneLabel">Teléfono / WhatsApp</dt>
+              <dd class="contact-list__val">
+                <a href="tel:+584127483632">+58 412-7483632</a>
+              </dd>
+            </div>
+            <div class="contact-list__row">
+              <dt>GitHub</dt>
+              <dd class="contact-list__val">
+                <a href="https://github.com/Henyo365" target="_blank" rel="noopener noreferrer">github.com/Henyo365 ↗</a>
+              </dd>
+            </div>
+            <div class="contact-list__row">
+              <dt data-i18n="cLocLabel">Ubicación</dt>
+              <dd class="contact-list__val" data-i18n="cLocVal">Coro, Falcón, Venezuela · Disponible Remoto</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="cv-box">
+          <h2 class="section__title" data-i18n="cvBoxHeading">Currículum Vitae (ES / EN)</h2>
+          <p class="section__sub" data-i18n="cvBoxSub">
+            Formato limpio, compatible con filtros ATS y listo para imprimir o adjuntar en LinkedIn y procesos de selección internacionales.
+          </p>
+
+          <div class="cv-cards">
+            <div class="cv-item">
+              <div>
+                <h3 class="cv-item__title" data-i18n="cvTitleEs">Currículum en Español</h3>
+                <p class="cv-item__meta" data-i18n="cvMetaEs">2 páginas · Formato ATS · PDF y versión web</p>
+              </div>
+              <div class="cv-item__actions">
+                <a class="btn btn--primary" href="cv/CV-Hendry-Yovera-ES.pdf" download>PDF (ES)</a>
+                <a class="btn btn--secondary" href="cv/cv-es.html" data-i18n="openWeb">Abrir web</a>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <div>
+                <h3 class="cv-item__title" data-i18n="cvTitleEn">Currículum en Inglés</h3>
+                <p class="cv-item__meta" data-i18n="cvMetaEn">2 páginas · Formato ATS · PDF y versión web</p>
+              </div>
+              <div class="cv-item__actions">
+                <a class="btn btn--primary" href="cv/CV-Hendry-Yovera-EN.pdf" download>PDF (EN)</a>
+                <a class="btn btn--secondary" href="cv/cv-en.html" data-i18n="openWeb">Abrir web</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p class="site-footer__brand">
+        <strong>Hendry José Yovera Rojas</strong> · <span data-i18n="footerRole">Ingeniero de Sistemas &amp; Desarrollador Full-Stack</span>
+      </p>
+      <ul class="site-footer__links" role="list">
+        <li><a href="cv/cv-es.html">CV (ES)</a></li>
+        <li><a href="cv/cv-en.html">Resume (EN)</a></li>
+        <li><a href="https://github.com/Henyo365" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="mailto:yhendry536@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL: PROJECT ARCHITECTURE CASE STUDY -->
+  <dialog id="project-modal" class="modal" closedby="any" aria-labelledby="modal-title">
+    <div class="modal__box">
+      <div class="modal__head">
+        <div>
+          <p class="modal__eyebrow" id="modal-category"></p>
+          <h2 class="modal__title" id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar ventana" data-i18n-aria="closeModal">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__summary" id="modal-summary"></p>
+        <h3 class="modal__subhead" data-i18n="modalHighlights">Arquitectura y logros técnicos</h3>
+        <ul class="modal__list" id="modal-highlights"></ul>
+        <h3 class="modal__subhead" data-i18n="modalStack">Tecnologías aplicadas</h3>
+        <ul class="tech-list" id="modal-stack" role="list"></ul>
+      </div>
+      <div class="modal__foot" id="modal-actions"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL: DOWNLOAD CV SELECTOR -->
+  <dialog id="cv-modal" class="modal modal--narrow" closedby="any" aria-labelledby="cv-modal-title">
+    <div class="modal__box">
+      <div class="modal__head">
+        <div>
+          <p class="modal__eyebrow">ATS-READY · PDF &amp; WEB</p>
+          <h2 class="modal__title" id="cv-modal-title" data-i18n="cvModalTitle">Descargar Currículum</h2>
+        </div>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar ventana" data-i18n-aria="closeModal">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__summary" data-i18n="cvModalDesc">Elige el idioma para descargar el archivo PDF o abrir la versión imprimible en el navegador.</p>
+        <div class="cv-modal-grid">
+          <div class="cv-modal-card">
+            <h3 class="cv-modal-card__title">Español (ES)</h3>
+            <p class="cv-modal-card__desc" data-i18n="cvModalEsDesc">Perfil completo, experiencia laboral, 7 proyectos clave y formación UNEFA.</p>
+            <div class="cv-item__actions">
+              <a class="btn btn--primary" href="cv/CV-Hendry-Yovera-ES.pdf" download data-i18n="downloadPdf">Descargar PDF</a>
+              <a class="btn btn--secondary" href="cv/cv-es.html" data-i18n="openWeb">Abrir web</a>
+            </div>
+          </div>
+          <div class="cv-modal-card">
+            <h3 class="cv-modal-card__title" lang="en">English (EN)</h3>
+            <p class="cv-modal-card__desc" data-i18n="cvModalEnDesc">Currículum internacional en inglés listo para vacantes remotas y globales.</p>
+            <div class="cv-item__actions">
+              <a class="btn btn--primary" href="cv/CV-Hendry-Yovera-EN.pdf" download data-i18n="downloadPdf">Descargar PDF</a>
+              <a class="btn btn--secondary" href="cv/cv-en.html" data-i18n="openWeb">Abrir web</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

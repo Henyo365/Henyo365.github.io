@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Hendry José Yovera Rojas | Ingeniero de Sistemas &amp; Desarrollador Full-Stack</title>
+  <meta name="description" content="Currículum Vitae de Hendry José Yovera Rojas — Ingeniero de Sistemas y Desarrollador Full-Stack, Mobile, Desktop/ERP y Sistemas en Rust.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+  <nav class="cv-toolbar" aria-label="Acciones del currículum">
+    <div class="cv-toolbar__inner">
+      <div class="cv-toolbar__group">
+        <a class="cv-tool-btn" href="../index.html">← Volver al Portafolio</a>
+        <a class="cv-tool-btn" href="cv-en.html" lang="en">English Version</a>
+      </div>
+      <div class="cv-toolbar__group">
+        <a class="cv-tool-btn" href="CV-Hendry-Yovera-ES.pdf" download>Descargar PDF</a>
+        <button type="button" class="cv-tool-btn cv-tool-btn--primary" id="print-cv-btn">Imprimir / Guardar PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="cv-sheet">
+    <header class="cv-header">
+      <h1 class="cv-name">Hendry José Yovera Rojas</h1>
+      <p class="cv-role">Ingeniero de Sistemas · Desarrollador Full-Stack, Mobile, Desktop &amp; Sistemas</p>
+      <ul class="cv-contact" role="list">
+        <li><a href="tel:+584127483632">+58 412-7483632</a></li>
+        <li><a href="mailto:yhendry536@gmail.com">yhendry536@gmail.com</a></li>
+        <li><a href="https://henyo365.github.io/" target="_blank" rel="noopener noreferrer">henyo365.github.io</a></li>
+        <li><a href="https://github.com/Henyo365" target="_blank" rel="noopener noreferrer">github.com/Henyo365</a></li>
+        <li>Coro, Venezuela (Remoto)</li>
+      </ul>
+    </header>
+
+    <section class="cv-section" aria-labelledby="es-profile">
+      <h2 class="cv-section__title" id="es-profile">Perfil Profesional</h2>
+      <p class="cv-summary">
+        Ingeniero de Sistemas (UNEFA, 2025) con experiencia práctica diseñando, desarrollando y desplegando software en producción de principio a fin: aplicaciones web Full-Stack (React, Next.js, TypeScript, Node.js), apps móviles multiplataforma (React Native / Expo), suites de escritorio POS/ERP (Electron + SQLite + hardware fiscal), automatización con IA/webhooks y motores nativos de baja latencia en Rust y Python. Enfocado en arquitectura limpia, seguridad multi-tenant, rendimiento y entrega completa orientada a resultados de negocio.
+      </p>
+    </section>
+
+    <section class="cv-section" aria-labelledby="es-skills">
+      <h2 class="cv-section__title" id="es-skills">Habilidades Técnicas</h2>
+      <div class="cv-skills">
+        <div class="cv-skills__row">
+          <span class="cv-skills__cat">Lenguajes:</span>
+          <span class="cv-skills__val">TypeScript, JavaScript (ES2024), Rust, Python, SQL, HTML5, CSS3</span>
+        </div>
+        <div class="cv-skills__row">
+          <span class="cv-skills__cat">Frontend &amp; 3D:</span>
+          <span class="cv-skills__val">React 19, Next.js (App Router), Vite, Tailwind CSS v4, Three.js (React Three Fiber / Drei), Framer Motion, React Router v7, TanStack (Query, Table, Virtual), Zustand, PWA, WebCodecs</span>
+        </div>
+        <div class="cv-skills__row">
+          <span class="cv-skills__cat">Desarrollo Móvil:</span>
+          <span class="cv-skills__val">React Native, Expo (Android, iOS, Web), React Navigation, Shopify React Native Skia, Reanimated, React Native Maps, GPS, Reconocimiento de Voz, Impresión y Códigos QR</span>
+        </div>
+        <div class="cv-skills__row">
+          <span class="cv-skills__cat">Backend, APIs &amp; Datos:</span>
+          <span class="cv-skills__val">Node.js, Express.js, SQLite (WAL / ACID), Prisma ORM, Firebase (Firestore, Auth, Storage, Hosting, Security Rules RBAC), Stripe API, Google Gemini API, Meta Webhooks (IG/FB/WA), Zod, WebRTC (aiortc)</span>
+        </div>
+        <div class="cv-skills__row">
+          <span class="cv-skills__cat">Desktop, Sistemas &amp; Hardware:</span>
+          <span class="cv-skills__val">Electron (contextIsolation, sandbox, IPC), Criptografía Ed25519 y scrypt, Impresoras Fiscales COM (TFHKA/Bixolon), Windows WASAPI / DXGI / Direct3D 11, ONNX Runtime, egui, OpenCV, PyAV, ExcelJS</span>
+        </div>
+        <div class="cv-skills__row">
+          <span class="cv-skills__cat">Cloud, Testing &amp; DevOps:</span>
+          <span class="cv-skills__val">Git, GitHub, GitLab, pnpm, npm, Yarn, Railway, Vercel, Docker (TURN/coturn), Vitest, Jest, ESLint, Oxlint</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section" aria-labelledby="es-exp">
+      <h2 class="cv-section__title" id="es-exp">Experiencia Laboral</h2>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">Desarrollador Full-Stack &amp; Sistemas <span class="cv-entry__org">| Independiente y Proyectos Comerciales</span></h3>
+          <span class="cv-entry__meta">Mayo 2025 – Presente</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Arquitecté, construí y desplegué plataformas comerciales en producción para clientes y comercios (TotalStore HS, Imprenta 3D, Stamply SaaS, MiRestaurante y suites POS/ERP), cubriendo Web, PWA, Mobile y Desktop.</li>
+          <li>Implementé arquitecturas multi-tenant con Firebase Firestore RBAC, servidores Node.js en Railway, integración de Google Gemini API, webhooks de Meta (Instagram, Facebook, WhatsApp) y sincronización offline/LAN.</li>
+          <li>Desarrollé módulos nativos de alto rendimiento en Rust y Python para audio en tiempo real offline (ONNX/WASAPI) y transmisión de escritorio/juegos por WebRTC con captura Direct3D 11 / DXGI.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">Desarrollador de Software / Programador <span class="cv-entry__org">| Remesas Venezuela</span></h3>
+          <span class="cv-entry__meta">Marzo 2025 – Mayo 2025</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Desarrollé e implementé el módulo de recargas para líneas telefónicas venezolanas dentro de la plataforma principal.</li>
+          <li>Integré la API de Stripe para el procesamiento seguro y automatizado de pagos, validaciones transaccionales y conciliación operativa.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">Desarrollador de Software / Programador <span class="cv-entry__org">| Revive Wellness Group</span></h3>
+          <span class="cv-entry__meta">Enero 2025 – Febrero 2025</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Diseñé y desarrollé de extremo a extremo la plataforma web de Revive Wellness Group, responsabilizándome tanto del frontend como de la lógica y servicios del backend.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section cv-section--page2" aria-labelledby="es-projects">
+      <h2 class="cv-section__title" id="es-projects">Proyectos de Ingeniería Destacados</h2>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">HYStore Business Suite v3.0 — POS &amp; ERP Comercial Multisede</h3>
+          <span class="cv-entry__meta">Desktop · ERP · Fiscal</span>
+        </div>
+        <p class="cv-entry__stack">Electron · React 19 · TypeScript · Tailwind v4 · SQLite (WAL/ACID) · Zustand · TanStack · ExcelJS · Firestore · Vitest</p>
+        <ul class="cv-bullets">
+          <li>Construí un ERP/POS comercial con base de datos SQLite relacional (aritmética en centavos enteros, migraciones y respaldos automáticos VACUUM INTO) y red LAN multi-terminal por HTTP + SSE con autenticación por token.</li>
+          <li>Implementé cumplimiento fiscal SENIAT (IVA 0/8/16%, IGTF 3%, Notas de Crédito y libros fiscales en .xlsx), consulta de tasa BCV, adaptador de impresoras fiscales COM (TFHKA/Bixolon), PIN con scrypt y licenciamiento offline Ed25519.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">Mando CRM — CRM Multinegocio y Centro de Mando con IA</h3>
+          <span class="cv-entry__meta"><a href="https://github.com/Henyo365/CRM" target="_blank" rel="noopener noreferrer">github.com/Henyo365/CRM</a></span>
+        </div>
+        <p class="cv-entry__stack">Monorepo pnpm · React · TypeScript · Vite · Tailwind · Node.js 22 (Railway) · Google Gemini API · Firebase Auth/Firestore · Meta Webhooks</p>
+        <ul class="cv-bullets">
+          <li>Desarrollé una PWA y backend en Railway que unifican múltiples comercios con sincronización entre instancias Firestore, cron jobs cada 2 minutos y webhooks de Instagram, Facebook y WhatsApp.</li>
+          <li>Integré Google Gemini API para análisis operativo y planificación de contenido, con aislamiento por roles (owner/partner) reforzado en Firestore Security Rules, servidor y UI.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">Stamply — Plataforma SaaS de Personalización 3D y E-commerce</h3>
+          <span class="cv-entry__meta"><a href="https://editor3d-production.up.railway.app/" target="_blank" rel="noopener noreferrer">editor3d-production.up.railway.app</a> · <a href="https://github.com/Henyo365/Editor_3D" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+        </div>
+        <p class="cv-entry__stack">Next.js · React · Three.js (React Three Fiber / Drei) · Tailwind CSS · Express.js · Prisma · Firebase · Vercel Blob · WebCodecs (mp4-muxer)</p>
+        <ul class="cv-bullets">
+          <li>Construí un editor 3D interactivo para personalización de prendas en tiempo real con técnicas DTF/Serigrafía/Foil, guías de impresión A4/A3, vista plana 2D y exportación de video MP4 mediante WebCodecs.</li>
+          <li>Separé la arquitectura en frontend y backend dedicados con panel administrativo, validación con Zod y gestión de activos en la nube.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">MiRestaurante v2.0 — POS, Cocina (KDS) y Menú Digital QR con 3D/AR</h3>
+          <span class="cv-entry__meta"><a href="https://github.com/Henyo365/Mi_Restaurant" target="_blank" rel="noopener noreferrer">github.com/Henyo365/Mi_Restaurant</a></span>
+        </div>
+        <p class="cv-entry__stack">Expo (React Native + Web/PWA) · TypeScript · Zustand · Zod · Firebase Auth/Firestore RBAC · Jest · Railway</p>
+        <ul class="cv-bullets">
+          <li>Implementé un sistema multi-restaurante con POS multi-moneda (USD/Bs), pantalla de cocina en vivo (KDS) con semáforo de tiempos y menú digital QR instalable como PWA con visor 3D/AR y seguimiento en tiempo real.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">TotalStore HS — E-commerce Web en Producción y App Móvil</h3>
+          <span class="cv-entry__meta"><a href="https://www.totalstorehs.shop/" target="_blank" rel="noopener noreferrer">totalstorehs.shop</a> · <a href="https://github.com/Henyo365/TotalStoreHS" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+        </div>
+        <p class="cv-entry__stack">React 19 · Vite 8 · React Router v7 · Framer Motion · Firebase 12 · React Native / Expo · HTML5 Canvas WebP</p>
+        <ul class="cv-bullets">
+          <li>Desarrollé tienda web con catálogo interactivo, pedidos por WhatsApp, conversión automática a tasa BCV, módulo de sorteos, compresión de imágenes WebP en cliente (~90% menos peso) y app móvil con impresión de tickets.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">Traductor RT — Traductor Simultáneo de Voz ES ↔ EN 100% Offline</h3>
+          <span class="cv-entry__meta">Sistemas · Rust · IA Local</span>
+        </div>
+        <p class="cv-entry__stack">Rust (Workspace 7 crates) · ONNX Runtime (ort) · Parakeet TDT INT8 · Opus-MT INT8 · Silero VAD v5 · WASAPI Loopback · WinRT TTS · egui</p>
+        <ul class="cv-bullets">
+          <li>Diseñé un pipeline concurrente bidireccional de baja latencia sin nube usando ring buffers lock-free, captura WASAPI Process Loopback sin eco y modelos neuronales cuantizados INT8 ejecutados localmente en Windows.</li>
+        </ul>
+      </article>
+
+      <article class="cv-entry">
+        <div class="cv-entry__head">
+          <h3 class="cv-entry__title">StreamPlay — Motor de Streaming de Juegos y Escritorio Remoto</h3>
+          <span class="cv-entry__meta">Sistemas · Streaming · <a href="https://github.com/Henyo365/ParsecClone" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+        </div>
+        <p class="cv-entry__stack">Rust Native DLL (DXGI / Direct3D 11) · Python · WebRTC (aiortc) · PyAV · OpenCV · Android/Gradle · ViGEmBus · Docker TURN</p>
+        <ul class="cv-bullets">
+          <li>Construí un motor de streaming de baja latencia con librería nativa en Rust (streamplay_native.dll) para captura DXGI/D3D11, transporte WebRTC con mandos virtuales ViGEmBus, cliente Android y servidor TURN propio en Docker.</li>
+        </ul>
+      </article>
+
+      <p class="cv-other-projects">
+        <strong>Otros proyectos entregados:</strong> <em>MotoGoLocal</em> (app de entregas en Expo con mapas y GPS) · <em>Agenda Docente</em> (app Expo con dictado por voz y notificaciones) · <em>BusJamGame</em> (juego 2D en React Native Skia) · <em>RoyalBet</em> (simulador full-stack Next.js + SQLite con feeds deportivos en vivo).
+      </p>
+    </section>
+
+    <section class="cv-section" aria-labelledby="es-edu">
+      <h2 class="cv-section__title" id="es-edu">Educación y Formación</h2>
+      <div class="cv-edu-row">
+        <strong>Ingeniería de Sistemas — Universidad Nacional Experimental de las Fuerzas Armadas (UNEFA)</strong>
+        <span class="cv-entry__meta">2025</span>
+      </div>
+      <p class="cv-edu-sub"><strong>Idiomas:</strong> Español (Nativo) · Inglés (Técnico / Lectura, documentación y comunicación profesional escrita)</p>
+    </section>
+  </main>
+
+  <script>
+    const printBtn = document.getElementById('print-cv-btn');
+    if (printBtn) {
+      printBtn.addEventListener('click', () => window.print());
+    }
+  </script>
+</body>
+</html>

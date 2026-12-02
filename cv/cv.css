@@ -1,0 +1,395 @@
+@layer reset, tokens, base, layout, toolbar, print;
+
+@layer reset {
+  html,
+  body,
+  h1,
+  h2,
+  h3,
+  p,
+  ul,
+  li,
+  dl,
+  dt,
+  dd {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  div,
+  header,
+  main,
+  section,
+  article,
+  footer,
+  nav,
+  a,
+  button {
+    box-sizing: border-box;
+  }
+}
+
+@layer tokens {
+  :root {
+    --cv-paper: #ffffff;
+    --cv-canvas: #efeee9;
+    --cv-ink: #111111;
+    --cv-ink-soft: #2e2e2c;
+    --cv-muted: #52524e;
+    --cv-rule-strong: #141413;
+    --cv-rule-subtle: #d6d5d0;
+    --cv-accent: #1d4ed8;
+    --cv-accent-hover: #1e40af;
+    --cv-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --cv-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+    font-family: var(--cv-font-sans);
+    font-size: 10pt;
+    line-height: 1.42;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    min-block-size: 100dvh;
+    padding-block-end: 48px;
+  }
+
+  a {
+    color: inherit;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+  }
+
+  a:hover {
+    color: var(--cv-accent);
+  }
+
+  :where(a:any-link, button):focus-visible {
+    outline: 2px solid var(--cv-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer toolbar {
+  .cv-toolbar {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 20;
+    background-color: #141413;
+    color: #f8f7f4;
+    border-block-end: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .cv-toolbar__inner {
+    max-inline-size: 8.5in;
+    margin-inline: auto;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .cv-toolbar__group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cv-tool-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-block-size: 36px;
+    padding: 0 14px;
+    border-radius: 6px;
+    font-family: var(--cv-font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background-color: transparent;
+    color: #f8f7f4;
+    transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .cv-tool-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+  }
+
+  .cv-tool-btn--primary {
+    background-color: var(--cv-accent);
+    border-color: var(--cv-accent);
+    color: #ffffff;
+  }
+
+  .cv-tool-btn--primary:hover {
+    background-color: var(--cv-accent-hover);
+    border-color: var(--cv-accent-hover);
+    color: #ffffff;
+  }
+
+  .cv-tool-btn:active {
+    transform: translateY(1px);
+  }
+}
+
+@layer layout {
+  .cv-sheet {
+    max-inline-size: 8.5in;
+    margin: 24px auto 0;
+    padding: 0.48in 0.56in;
+    background-color: var(--cv-paper);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 12px 32px rgba(0, 0, 0, 0.06);
+  }
+
+  /* Header matching Hendry's clean executive ATS aesthetic */
+  .cv-header {
+    padding-block-end: 10pt;
+    border-block-end: 1.5pt solid var(--cv-rule-strong);
+    margin-block-end: 11pt;
+  }
+
+  .cv-name {
+    font-size: 20.5pt;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    color: var(--cv-ink);
+    text-transform: uppercase;
+  }
+
+  .cv-role {
+    margin-block-start: 3pt;
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: var(--cv-ink-soft);
+  }
+
+  .cv-contact {
+    margin-block-start: 5pt;
+    font-size: 9pt;
+    font-weight: 500;
+    color: var(--cv-ink);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4pt 8pt;
+    list-style: none;
+  }
+
+  .cv-contact li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8pt;
+  }
+
+  .cv-contact li:not(:last-child)::after {
+    content: "|";
+    color: var(--cv-muted);
+    font-weight: 400;
+  }
+
+  /* Sections */
+  .cv-section {
+    margin-block-end: 11pt;
+  }
+
+  .cv-section:last-child {
+    margin-block-end: 0;
+  }
+
+  .cv-section__title {
+    font-size: 10pt;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--cv-ink);
+    padding-block-end: 3pt;
+    border-block-end: 1pt solid var(--cv-rule-strong);
+    margin-block-end: 6.5pt;
+    break-after: avoid;
+  }
+
+  .cv-summary {
+    font-size: 9.4pt;
+    color: var(--cv-ink-soft);
+    line-height: 1.44;
+  }
+
+  /* Technical Skills Matrix */
+  .cv-skills {
+    display: grid;
+    gap: 3.5pt;
+    font-size: 9.2pt;
+    line-height: 1.38;
+  }
+
+  .cv-skills__row {
+    display: grid;
+    grid-template-columns: 152pt 1fr;
+    gap: 8pt;
+    align-items: baseline;
+  }
+
+  .cv-skills__cat {
+    font-weight: 700;
+    color: var(--cv-ink);
+  }
+
+  .cv-skills__val {
+    color: var(--cv-ink-soft);
+  }
+
+  /* Experience & Project Entries */
+  .cv-entry {
+    margin-block-end: 8.5pt;
+    break-inside: avoid;
+  }
+
+  .cv-entry:last-child {
+    margin-block-end: 0;
+  }
+
+  .cv-entry__head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4pt 12pt;
+    margin-block-end: 2.5pt;
+  }
+
+  .cv-entry__title {
+    font-size: 9.8pt;
+    font-weight: 700;
+    color: var(--cv-ink);
+  }
+
+  .cv-entry__org {
+    font-weight: 600;
+    color: var(--cv-ink-soft);
+  }
+
+  .cv-entry__meta {
+    font-size: 8.8pt;
+    font-weight: 600;
+    color: var(--cv-muted);
+    white-space: nowrap;
+  }
+
+  .cv-entry__stack {
+    font-family: var(--cv-font-mono);
+    font-size: 8pt;
+    color: var(--cv-muted);
+    margin-block-end: 3pt;
+  }
+
+  .cv-bullets {
+    padding-inline-start: 14pt;
+    display: grid;
+    gap: 2pt;
+    font-size: 9.2pt;
+    color: var(--cv-ink-soft);
+    line-height: 1.38;
+  }
+
+  .cv-bullets li::marker {
+    color: var(--cv-ink);
+  }
+
+  .cv-other-projects {
+    margin-block-start: 7pt;
+    padding-block-start: 5pt;
+    border-block-start: 0.75pt solid var(--cv-rule-subtle);
+    font-size: 8.9pt;
+    color: var(--cv-ink-soft);
+    line-height: 1.4;
+    break-inside: avoid;
+  }
+
+  .cv-other-projects strong {
+    color: var(--cv-ink);
+  }
+
+  .cv-edu-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4pt 12pt;
+    font-size: 9.4pt;
+  }
+
+  .cv-edu-sub {
+    margin-block-start: 3pt;
+    font-size: 9pt;
+    color: var(--cv-ink-soft);
+  }
+
+  @media (max-width: 720px) {
+    .cv-sheet {
+      margin: 0;
+      padding: 20px 18px;
+      box-shadow: none;
+    }
+
+    .cv-skills__row {
+      grid-template-columns: 1fr;
+      gap: 1pt;
+    }
+
+    .cv-entry__meta {
+      white-space: normal;
+    }
+  }
+}
+
+@layer print {
+  @page {
+    size: letter;
+    margin: 0.44in 0.52in;
+  }
+
+  @media print {
+    html,
+    body {
+      background-color: #ffffff;
+      padding: 0;
+      margin: 0;
+      min-block-size: auto;
+    }
+
+    .cv-toolbar {
+      display: none;
+    }
+
+    .cv-sheet {
+      max-inline-size: none;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    a {
+      color: var(--cv-ink);
+      text-decoration: none;
+    }
+
+    .cv-section--page2 {
+      break-before: page;
+    }
+  }
+}
